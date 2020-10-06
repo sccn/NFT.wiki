@@ -85,19 +85,14 @@ page](http://sccn.ucsd.edu/nft/).
 NFT User's Manual
 -----------------
 
--   [Chapter 01: Getting Started with
-    NFT](Chapter_01:_Getting_Started_with_NFT "wikilink")
--   [Chapter 02: Head Modeling from MR
-    Images](Chapter_02:_Head_Modeling_from_MR_Images "wikilink")
--   [Chapter 03: Forward Model
-    Generation](Chapter_03:_Forward_Model_Generation "wikilink")
+-   [Chapter 01: Getting Started with NFT](Chapter_01:_Getting_Started_with_NFT "wikilink")
+-   [Chapter 02: Head Modeling from MR Images](Chapter_02:_Head_Modeling_from_MR_Images "wikilink")
+-   [Chapter 03: Forward Model Generation](Chapter_03:_Forward_Model_Generation "wikilink")
 -   [Chapter 04: NFT Examples](/Chapter_04:_NFT_Examples "wikilink")
--   [Chapter 05: NFT Commands and
-    Functions](/hapter_05:_NFT_Commands_and_Functions "wikilink")
+-   [Chapter 05: NFT Commands and Functions](/Chapter_05:_NFT_Commands_and_Functions "wikilink")
 -   [Appendix A: BEM Mesh Format](NFT_Appendix_A "wikilink")
 -   [Appendix B: Function Reference](NFT_Appendix_B "wikilink")
--   [Appendix C: Effect of brain-to-skull conductivity ratio
-    estimate](NFT_Appendix_C "wikilink")
+-   [Appendix C: Effect of brain-to-skull conductivity ratio estimate](NFT_Appendix_C "wikilink")
 
 
 -   [Click here to download the NFT User Manual as a PDF book](PDF_Tutorial.pdf)
