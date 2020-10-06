@@ -1,6 +1,3 @@
-{ {BFNFT\|Chapter 01: Getting Started with NFT\|Getting Started with
-NFT\|Chapter 03: Forward Model Generation\|Forward Model Generation} }
-
 The steps of head modeling are segmentation, mesh generation, and
 co-registration of electrode locations with scalp surface. User may also
 generate a source space to be used in the solution of the inverse
@@ -8,8 +5,7 @@ problem. Figure 2 shows the steps of head modeling using MR images.
 
 <center>
 
-[Figure 2: Head modeling from MR
-images](/Image:NFM_Toolboox_UsersManual_html_2aaa1b22.gif "wikilink")
+![](NFM_Toolboox_UsersManual_html_2aaa1b22.gif)
 
 </center>
 
