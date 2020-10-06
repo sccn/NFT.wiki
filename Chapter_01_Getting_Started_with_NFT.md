@@ -1,6 +1,3 @@
-{ {BFNFT\|Main_Page\|SCCN Wiki Home\|Chapter 02: Head Modeling from MR
-Images\|Head Modeling from MR Images} }
-
 Introduction
 ------------
 
@@ -125,7 +122,3 @@ main menu is for Forward Model Generation. This opens up the Forward
 Model Generation interface which is used to compute the BEM coefficient
 matrix, create the transfer matrices for each sensor, and generate lead
 field matrices for a source distribution.
-
-{ {BFNFT\|Main_Page\|SCCN Wiki Home\|Chapter 02: Head Modeling from MR
-Images\|Head Modeling from MR Images} }
-[Category:NFT](/Category:NFT "wikilink")[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")
