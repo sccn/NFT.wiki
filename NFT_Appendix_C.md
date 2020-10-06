@@ -1,6 +1,3 @@
-{ {BFNFT\|NFT Appendix B\|NFT Function Reference\|Main Page\|SCCN Wiki
-Home} }
-
 Effect of brain-to-skull conductivity ratio estimate on EEG source localization
 -------------------------------------------------------------------------------
 
@@ -38,7 +35,7 @@ errors up to 1 cm (Akalin Acar & Makeig, 2012). Therefore, correct
 modeling of skull conductivity is an important factor for EEG source
 localization.
 
-[800px](/Image:wiki_figure.png "wikilink")
+![](wiki_figure.png "wikilink")
 
 Figure 1. Equivalent dipole source localization error directions
 (arrows) and magnitudes (colors) for a 4-layer realistic BEM head model
@@ -49,7 +46,3 @@ Cartesian grid of single equivalent dipole sources with 8-mm spacing
 filling the brain volume. The three columns show the errors when the
 equivalent dipole sources are oriented in x-, y-, and z-directions,
 respectively.
-
-{ {BFNFT\|NFT Appendix B\|BEM Mesh Format\|Main Page\|SCCN Wiki Home} }
-[Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")
