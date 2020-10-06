@@ -95,7 +95,7 @@ model from MR images:
 
 <center>
 
-[400px\|Figure 1. Toolbox main window](/Image:NFT_ui.png "wikilink")
+[400px\|Figure 1. Toolbox main window](NFT_ui.png "wikilink")
 
 </center>
 
