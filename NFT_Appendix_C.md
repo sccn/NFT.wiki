@@ -35,7 +35,7 @@ errors up to 1 cm (Akalin Acar & Makeig, 2012). Therefore, correct
 modeling of skull conductivity is an important factor for EEG source
 localization.
 
-![](wiki_figure.png "wikilink")
+![](Wiki_figure.png "wikilink")
 
 Figure 1. Equivalent dipole source localization error directions
 (arrows) and magnitudes (colors) for a 4-layer realistic BEM head model
