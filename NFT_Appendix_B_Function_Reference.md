@@ -1,6 +1,3 @@
-{ {BFNFT\|NFT Appendix A\|BEM Mesh Format\|NFT Appendix C\|Effect of
-brain-to-skull conductivity ratio estimate} }
-
 bem_create_model
 ----------------
 
@@ -591,8 +588,3 @@ warping_main_function
 `  CCSF_w   - warped CSF mesh coordinates  `
 `  W, A, e  - warping transform parameters  `
 `  LMm2     - warped landmarks  `
-
-{ {BFNFT\|NFT Appendix A\|BEM Mesh Format\|NFT Appendix C\|Effect of
-brain-to-skull conductivity ratio estimate} }
-[Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")
