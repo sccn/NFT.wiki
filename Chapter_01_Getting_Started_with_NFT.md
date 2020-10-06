@@ -94,9 +94,7 @@ modeling panel provides the following operations when creating a head
 model from MR images:
 
 <center>
-
-[400px\|Figure 1. Toolbox main window](NFT_ui.png "wikilink")
-
+![](NFT_ui.png)
 </center>
 
 
