@@ -340,8 +340,3 @@ References
 \[1\] F. Darvas, J.J. Ermer, J.C. Mosher, R.M. Leahy, Generic head
 models for atlas-based EEG source analysis, Human Brain Mapping, vol.
 27(2), 2005, pp 129-143.
-
-{ {BFNFT\|Chapter 01: Getting Started with NFT\|Getting Started with
-NFT\|Chapter 03: Forward Model Generation\|Forward Model Generation} }
-[Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")
