@@ -1,6 +1,3 @@
-{ {BFNFT\|Chapter 01: Getting Started with NFT\|Getting Started with
-NFT\|Chapter 03: Forward Model Generation\|Forward Model Generation} }
-
 The steps of head modeling are segmentation, mesh generation, and
 co-registration of electrode locations with scalp surface. User may also
 generate a source space to be used in the solution of the inverse
@@ -8,8 +5,7 @@ problem. Figure 2 shows the steps of head modeling using MR images.
 
 <center>
 
-[Figure 2: Head modeling from MR
-images](/Image:NFM_Toolboox_UsersManual_html_2aaa1b22.gif "wikilink")
+![Figure 2: steps of head modeling using MR images](NFM_Toolboox_UsersManual_html_2aaa1b22.gif)
 
 </center>
 
@@ -50,9 +46,9 @@ various stages of segmentation.
 
 <center>
 
-[200px](/Image:NFT_from_MRI_segmentation.png "wikilink") .....
-[800px\|Figure 3: Interface for
-segmentation.](/Image:NFT_segmentation.png "wikilink")
+![](NFT_from_MRI_segmentation.png) .....
+![Figure 3: Interface for
+segmentation](NFT_segmentation.png)
 
 </center>
 
@@ -111,10 +107,10 @@ Mask”.
 
 <center>
 
-[800px\|Figure 4: Interface of segmentation during setting lowest point
-for cerebellum.](/Image:_NFT_cerebellarlowpoint.png "wikilink") ......
-[800px\|Figure 5: Interface of segmentation during a seed point
-selection on WM.](/Image:_NFT_WMpointselection.png "wikilink")
+![Figure 4: Interface of segmentation during setting lowest point
+for cerebellum.](_NFT_cerebellarlowpoint.png "wikilink") ......
+![Figure 5: Interface of segmentation during a seed point
+selection on WM.](_NFT_WMpointselection.png "wikilink")
 
 </center>
 
@@ -130,15 +126,12 @@ segmented and can be seen by “Outer skull mask”.
 
 <center>
 
-[800px\|Figure 6: Interface of segmentation to select an axial slice
-where the eyes are clearly
-observed.](/Image:NFT_eyeselection.png "wikilink")
+![Figure 6: Interface of segmentation to select an axial slice where the eyes are clearly observed.](NFT_eyeselection.png "wikilink")
 
 </center>
 <center>
 
-[600px\|Figure 7: Matlab figure to click on eye
-lobes.](/Image:NFT_eyelobes.png "wikilink")
+![Figure 7: Matlab figure to click on eye lobes.](NFT_eyelobes.png "wikilink")
 
 </center>
 
@@ -191,9 +184,9 @@ The mesh generation process is described below.
 
 <center>
 
-[200px](/Image:NFT_from_MRI_mesh_gen.png "wikilink") .....
-[650px\|Figure 8: Interface for mesh
-generation.](/Image:NFT_meshgeneration_ui.png "wikilink")
+![](NFT_from_MRI_mesh_gen.png "wikilink") .....
+![Figure 8: Interface for mesh
+generation.](NFT_meshgeneration_ui.png "wikilink")
 
 </center>
 
@@ -249,9 +242,8 @@ dipole position.
 
 <center>
 
-[200px](/Image:NFT_from_MRI_source_space.png "wikilink") ..... [Figure
-9: Interface for source space
-generation.](/Image:NFT_sourcespacegen.png "wikilink")
+![](NFT_from_MRI_source_space.png "wikilink") ..... 
+![Figure 9: Interface for source space generation.](NFT_sourcespacegen.png "wikilink")
 
 </center>
 
@@ -291,9 +283,8 @@ as Session_Name_Subject_Name_headsensors.sens in ASCII format.
 
 <center>
 
-[200px](/Image:NFT_from_MRI_coreg.png "wikilink") .... [Figure 10:
-Interface for
-co-registration.](/Image:NFT_coregistration.png "wikilink")
+![](NFT_from_MRI_coreg.png "wikilink") .... 
+![Figure 10: Interface for co-registration.](NFT_coregistration.png "wikilink")
 
 </center>
 
@@ -337,9 +328,8 @@ In Figure 11 the interface for warping module is shown.
 
 <center>
 
-[200px](/Image:NFT_from_Warping.png "wikilink") ..... [600px\|Figure 11:
-Interface warping of a template head
-model.](/Image:NFT_warping_ui.png "wikilink")
+![](NFT_from_Warping.png "wikilink") ..... 
+![Figure 11: Interface warping of a template head model.](NFT_warping_ui.png "wikilink")
 
 </center>
 
@@ -350,8 +340,3 @@ References
 \[1\] F. Darvas, J.J. Ermer, J.C. Mosher, R.M. Leahy, Generic head
 models for atlas-based EEG source analysis, Human Brain Mapping, vol.
 27(2), 2005, pp 129-143.
-
-{ {BFNFT\|Chapter 01: Getting Started with NFT\|Getting Started with
-NFT\|Chapter 03: Forward Model Generation\|Forward Model Generation} }
-[Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")

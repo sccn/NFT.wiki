@@ -1,6 +1,3 @@
-{ {BFNFT\|Main_Page\|SCCN Wiki Home\|Chapter 02: Head Modeling from MR
-Images\|Head Modeling from MR Images} }
-
 Introduction
 ------------
 
@@ -93,12 +90,7 @@ template head model can be warped to digitized sensors. The head
 modeling panel provides the following operations when creating a head
 model from MR images:
 
-<center>
-
-[400px\|Figure 1. Toolbox main window](/Image:NFT_ui.png "wikilink")
-
-</center>
-
+![NFT_ui](NFT_ui.png)
 
 **Image Segmentation**
 
@@ -130,7 +122,3 @@ main menu is for Forward Model Generation. This opens up the Forward
 Model Generation interface which is used to compute the BEM coefficient
 matrix, create the transfer matrices for each sensor, and generate lead
 field matrices for a source distribution.
-
-{ {BFNFT\|Main_Page\|SCCN Wiki Home\|Chapter 02: Head Modeling from MR
-Images\|Head Modeling from MR Images} }
-[Category:NFT](/Category:NFT "wikilink")[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")

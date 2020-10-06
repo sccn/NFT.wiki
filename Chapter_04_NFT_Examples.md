@@ -1,7 +1,3 @@
-{ {BFNFT\|Chapter 03: Forward Model Generation\|Forward Model
-Generation\|Chapter 05: NFT Commands and Functions\|NFT Commands and
-Functions} }
-
 In this section, two head modeling examples are presented. Both of these
 examples use the same subject. The first example generates a realistic
 head model using the MR image of the subject. The second example warps
@@ -13,18 +9,21 @@ of the resulting output files are also given.
 Head Model Generation
 ---------------------
 
-For the first example a four layer mesh is generated for the subject
+For the first example, a four-layer mesh is generated for the subject
 through segmentation and mesh generation steps. The mesh consists of
-scalp, skull, csf and brain layers for a total of 16016 nodes and 32024
+scalp, skull, csf, and brain layers for a total of 16016 nodes and 32024
 elements. The individual layers can be seen in Figure 13.
 
 <center>
 
-\(a\) [a](/Image:NFM_Toolboox_UsersManual_html_56c540a1.gif "wikilink")
-... (b)
-[b](/Image:NFM_Toolboox_UsersManual_html_28d79845.gif "wikilink") ...
-(c) [c](/Image:NFM_Toolboox_UsersManual19x.png "wikilink") ... (d)
-[d](/Image:NFM_Toolboox_UsersManual_html_m69f7a676.gif "wikilink")
+(a) 
+![a](NFM_Toolboox_UsersManual_html_56c540a1.gif "wikilink") ...
+(b)
+![b](NFM_Toolboox_UsersManual_html_28d79845.gif "wikilink") ...
+(c) 
+![c](NFM_Toolboox_UsersManual19x.png "wikilink") ... 
+(d)
+![d](NFM_Toolboox_UsersManual_html_m69f7a676.gif "wikilink")
 
 </center>
 
@@ -37,8 +36,7 @@ co-registered. The result of co-registration can be seed in Figure 14.
 
 <center>
 
-[Figure 14: Registered electrode locations on the scalp
-mesh.](/Image:NFM_Toolboox_UsersManual_html_7b73089f.gif "wikilink")
+![Figure 14: Registered electrode locations on the scalp mesh.](NFM_Toolboox_UsersManual_html_7b73089f.gif "wikilink")
 
 </center>
 
@@ -50,10 +48,14 @@ literature. The results of warping can be seen in Figure 15.
 
 <center>
 
-\(a\) [a](/Image:NFM_Toolboox_UsersManual_html_3bc436a3.gif "wikilink")
-... (b) [b](/Image:NFM_Toolboox_UsersManual23x.png "wikilink") ... (c)
-[c](/Image:NFM_Toolboox_UsersManual_html_m350221ff.gif "wikilink") ...
-(d) [d](/Image:NFM_Toolboox_UsersManual_html_m788a9795.gif "wikilink")
+(a)
+![a](NFM_Toolboox_UsersManual_html_3bc436a3.gif "wikilink") ...
+(b) 
+![b](NFM_Toolboox_UsersManual23x.png "wikilink") ... 
+(c)
+![c](NFM_Toolboox_UsersManual_html_m350221ff.gif "wikilink") ...
+(d) 
+![d](NFM_Toolboox_UsersManual_html_m788a9795.gif "wikilink")
 
 </center>
 
@@ -161,10 +163,3 @@ entered as SubjectB and session name as Session1.
 | Session1.tmte                      | 32.7 MB   |
 | Session1_LFM.mat                   | 16.9 MB   |
 |                                    |           |
-
-{ {BFNFT\|Chapter 03: Forward Model Generation\|Forward Model
-Generation\|Chapter 05: NFT Commands and Functions\|NFT Toolbox Commands
-and Functions} }
-
-[Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")

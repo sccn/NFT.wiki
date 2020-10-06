@@ -1,6 +1,6 @@
 ### Open Source Matlab Toolbox for Neuroelectromagnetic Forward Head Modeling
 
-[right](/Image:NFTsmall.jpg "wikilink")
+![right](NFTsmall.jpg "wikilink")
 
 ### What is NFT?
 
@@ -120,7 +120,3 @@ Project Scientist
 zeynep@sccn.ucsd.edu
 
 </div>
-
-{ {ReturnTo\|Main_Page\|SCCN Wiki Home} }
-[Category:NFT](/Category:NFT "wikilink")
-[Category:PDF](/Category:PDF "wikilink")

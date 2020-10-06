@@ -1,6 +1,3 @@
-{ {BFNFT\|Chapter 04: NFT Examples\|NFT Examples\|NFT Appendix A\|BEM
-Mesh Format} }
-
 This section summarizes the MATLAB commands and data structures used for
 each stage of head modeling using the NFT toolbox. The function
 reference can be found in Appendix B
@@ -163,7 +160,3 @@ vectors.
 is used for IPA and
 [utilbem_pot_unbound()](/NFT_Appendix_B#utilbem_pot_unbound "wikilink")
 is used without IPA.
-
-{ {BFNFT\|Chapter 04: NFT Examples\|NFT Examples\|NFT Appendix A\|BEM
-Mesh Format} } [Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")
