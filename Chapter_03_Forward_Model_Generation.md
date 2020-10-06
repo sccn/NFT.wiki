@@ -190,8 +190,3 @@ and Biol., vol. 49(5), 2004, pp 5011-28.
 \[3\] N.G. Gencer, Z. Akalin Acar, Use of the isolated problem approach
 for multi-compartment BEM models of electro-magnetic source imaging,
 Physics in Med. and Biol., vol. 50, 2005, pp 3007-22.
-
-{ {BFNFT\|Chapter 02: Head Modeling from MR Images\|Head Modeling from
-MR Images\|Chapter 04: NFT Examples\|NFT Examples} }
-[Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")
