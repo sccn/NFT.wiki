@@ -90,9 +90,9 @@ NFT User's Manual
 -   [Chapter 03: Forward Model Generation](Chapter_03:_Forward_Model_Generation "wikilink")
 -   [Chapter 04: NFT Examples](Chapter_04:_NFT_Examples "wikilink")
 -   [Chapter 05: NFT Commands and Functions](Chapter_05:_NFT_Commands_and_Functions "wikilink")
--   [Appendix A: BEM Mesh Format](NFT_Appendix_A "wikilink")
--   [Appendix B: Function Reference](NFT_Appendix_B "wikilink")
--   [Appendix C: Effect of brain-to-skull conductivity ratio estimate](NFT_Appendix_C "wikilink")
+-   [Appendix A: BEM Mesh Format]
+-   [Appendix B: Function Reference]
+-   [Appendix C: Effect of brain-to-skull conductivity ratio estimate]
 
 
 -   [Click here to download the NFT User Manual as a PDF book](PDF_Tutorial.pdf)
