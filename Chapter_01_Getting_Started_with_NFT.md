@@ -45,7 +45,7 @@ Started section provides an overview of the interface. Head modeling
 from 3D MR images is described next, followed by head modeling from
 template warping. This is followed by a section on forward modeling and
 examples. The [final
-section](/Chapter_05:_NFT_Commands_and_Functions "wikilink") is a
+section](Chapter_05_NFT_Commands_and_Functions "wikilink") is a
 summary of all toolbox functions and commands.
 
 Installation and Configuration

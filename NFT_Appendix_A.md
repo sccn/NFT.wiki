@@ -1,6 +1,3 @@
-{ {BFNFT\|Chapter 05: NFT Commands and Functions\|NFT Commands and
-Functions\|NFT Appendix B\|NFT Function Reference} }
-
 BEM Mesh Format
 ---------------
 
@@ -47,8 +44,3 @@ is the element index, and runs from one to the number of elements in the
 mesh. The next three (linear mesh) or six (quadratic mesh) columns
 define the node indexes for the element. Note that the order of nodes
 are important, and define the orientation of the element.
-
-{ {BFNFT\|Chapter 05: NFT Commands and Functions\|NFT Commands and
-Functions\|NFT Appendix B\|NFT Function Reference} }
-[Category:NFT](/Category:NFT "wikilink")
-[Category:NFT_Tutorial](/Category:NFT_Tutorial "wikilink")
