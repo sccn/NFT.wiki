@@ -1,6 +1,3 @@
-{ {BFNFT\|Chapter 02: Head Modeling from MR Images\|Head Modeling from
-MR Images\|Chapter 04: NFT Examples\|NFT Examples} }
-
 Forward Problem: Boundary Element Method
 ----------------------------------------
 
@@ -54,8 +51,7 @@ The user interface is shown in Figure 12.
 
 <center>
 
-[Figure 12: Interface for Forward Model
-Generation.](/Image:NFT_forward_ui.png "wikilink")
+![Figure 12: Interface for Forward Model Generation.](NFT_forward_ui.png "wikilink")
 
 </center>
 
