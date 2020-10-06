@@ -93,10 +93,7 @@ template head model can be warped to digitized sensors. The head
 modeling panel provides the following operations when creating a head
 model from MR images:
 
-<center>
-![](NFT_ui.png)
-</center>
-
+![NFT_ui](NFT_ui.png)
 
 **Image Segmentation**
 
