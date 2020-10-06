@@ -86,28 +86,21 @@ NFT User's Manual
 -----------------
 
 -   [Chapter 01: Getting Started with
-    NFT](/Chapter_01:_Getting_Started_with_NFT "wikilink")
+    NFT](Chapter_01:_Getting_Started_with_NFT "wikilink")
 -   [Chapter 02: Head Modeling from MR
-    Images](/Chapter_02:_Head_Modeling_from_MR_Images "wikilink")
+    Images](Chapter_02:_Head_Modeling_from_MR_Images "wikilink")
 -   [Chapter 03: Forward Model
-    Generation](/Chapter_03:_Forward_Model_Generation "wikilink")
+    Generation](Chapter_03:_Forward_Model_Generation "wikilink")
 -   [Chapter 04: NFT Examples](/Chapter_04:_NFT_Examples "wikilink")
 -   [Chapter 05: NFT Commands and
-    Functions](/Chapter_05:_NFT_Commands_and_Functions "wikilink")
--   [Appendix A: BEM Mesh Format](/NFT_Appendix_A "wikilink")
--   [Appendix B: Function Reference](/NFT_Appendix_B "wikilink")
+    Functions](/hapter_05:_NFT_Commands_and_Functions "wikilink")
+-   [Appendix A: BEM Mesh Format](NFT_Appendix_A "wikilink")
+-   [Appendix B: Function Reference](NFT_Appendix_B "wikilink")
 -   [Appendix C: Effect of brain-to-skull conductivity ratio
-    estimate](/NFT_Appendix_C "wikilink")
-
-<!-- -->
-
--   **\[{ {fullurl:Category:NFT_Tutorial\|action=pdfbook} } Click here
-    to download the NFT User Manual as a PDF book\]**
+    estimate](NFT_Appendix_C "wikilink")
 
 
-
-(Note: The PDF is generated dynamically. Please do not refresh the page
-before it begins downloading.)
+-   [Click here to download the NFT User Manual as a PDF book](PDF_Tutorial.pdf)
 
 <div align=right>
 
