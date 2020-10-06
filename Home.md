@@ -95,7 +95,7 @@ NFT User's Manual
 -   [Appendix C: Effect of brain-to-skull conductivity ratio estimate]
 
 
--   [Click here to download the NFT User Manual as a PDF book](PDF_Tutorial.pdf)
+-   [Click here to download the NFT User Manual as a PDF book](NFT_Tutorial.pdf)
 
 <div align=right>
 
