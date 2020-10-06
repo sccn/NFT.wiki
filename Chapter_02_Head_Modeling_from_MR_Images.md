@@ -47,8 +47,7 @@ various stages of segmentation.
 <center>
 
 ![](NFT_from_MRI_segmentation.png) .....
-![Figure 3: Interface for
-segmentation](NFT_segmentation.png)
+![Figure 3: Interface for segmentation](NFT_segmentation.png)
 
 </center>
 
@@ -108,9 +107,9 @@ Mask”.
 <center>
 
 ![Figure 4: Interface of segmentation during setting lowest point
-for cerebellum.](_NFT_cerebellarlowpoint.png "wikilink") ......
+for cerebellum.](NFT_cerebellarlowpoint.png "wikilink") ......
 ![Figure 5: Interface of segmentation during a seed point
-selection on WM.](_NFT_WMpointselection.png "wikilink")
+selection on WM.](NFT_WMpointselection.png "wikilink")
 
 </center>
 
